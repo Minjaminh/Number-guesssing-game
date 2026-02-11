@@ -10,13 +10,30 @@ public class Main{
         int guess = 0;
         int attempts = 0;
         int min = 1;
-        int max = 50;
-        int randomNumber = random.nextInt(min, max + 1);
+        int max = 1;
+        String difficulty;
+
+
 
         System.out.println("\n╔════════════════════════════════════════╗");
         System.out.println("║         NUMBER GUESSING GAME           ║");
         System.out.println("╚════════════════════════════════════════╝");
-        System.out.printf("     Pick a number between %d and %d     \n", min, max);
+        System.out.println("Select a difficulty (easy, medium or hard)");
+
+        difficulty = scanner.nextLine().toLowerCase();
+        while(!difficulty.equals("easy") && !difficulty.equals("medium") && !difficulty.equals("hard")) {
+            System.out.println("That difficulty is invalid");
+            System.out.println("Please enter either 'easy', 'medium' or 'hard'");
+            difficulty = scanner.nextLine().toLowerCase();
+        }
+        switch(difficulty){
+            case "easy" -> max = 10;
+            case "medium" -> max = 50;
+            case "hard" -> max = 100;
+            default -> System.exit(1234);
+        }
+        int randomNumber = random.nextInt(min, max + 1);
+        System.out.printf("     Guess a number between %d and %d     \n", min, max);
         System.out.println("          You have 5 guesses             ");
         while(guess != randomNumber) {
             attempts++;
