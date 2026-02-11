@@ -47,7 +47,7 @@ public class Main{
             }
 
             switch(attempts){
-                case 1 -> System.out.println("You lucky bas...");
+                case 1 -> System.out.println("You lucky bas..");
                 case 2 -> System.out.println("Wow, incredible");
                 case 3 -> System.out.println("Nice, really good");
                 case 4 -> System.out.println("Not bad");
