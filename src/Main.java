@@ -56,7 +56,7 @@ public class Main{
 
             if(attempts == 1){
                 System.out.println("It took you 1 attempt");
-            } else if(attempts > 1 && attempts < 5) {
+            } else if(attempts > 1 && attempts < 6) {
                 System.out.println("Your guess is correct, it was " + randomNumber);
                 System.out.printf("It took you %d attempts\n", attempts);
             } else {
@@ -67,7 +67,7 @@ public class Main{
                 case 1 -> System.out.println("You lucky bas..");
                 case 2 -> System.out.println("Wow, incredible");
                 case 3 -> System.out.println("Nice, really good");
-                case 4 -> System.out.println("Not bad");
+                case 4,5 -> System.out.println("Not bad");
                 default -> System.out.println("Damn, you suck");
             }
 
